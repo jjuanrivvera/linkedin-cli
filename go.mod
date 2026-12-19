@@ -1,6 +1,6 @@
 module github.com/jjuanrivvera/linkedin-cli
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/browserutils/kooky v0.2.10
